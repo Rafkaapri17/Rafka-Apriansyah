@@ -20,6 +20,8 @@ B. Analisis Perlindungan HAKI Produk
 2. Merek (Trademark):
 	• Nama Brand: Temara Coffee
 	• Logo & Elemen Visual: Logo berwarna krem dengan tulisan "TEMARA", Better Mood" bernuansa cokelat khas kedai kopi.
+<img width="832" height="777" alt="IMG-20261028-WA0002" src="https://github.com/user-attachments/assets/1790884c-c8c9-461c-8a96-301f3e77dfd2" />
+
 
 	• Fungsi Perlindungan: Mencegah pihak atau pengembang lain membuat dan mengedarkan aplikasi kasir serupa dengan menggunakan nama atau identitas logo yang dapat membingungkan pengguna maupun konsumen.
 
