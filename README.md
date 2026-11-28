@@ -19,7 +19,7 @@ B. Analisis Perlindungan HAKI Produk
 	• Pernyataan Hak Cipta: Hak Cipta © 2026 oleh Rafka Apriansyah. Seluruh hak dilindungi undang-undang.
 2. Merek (Trademark):
 	• Nama Brand: Temara Coffee
-	• Logo & Elemen Visual: Logo lingkaran berwarna krem dengan tulisan "TEMARA" dan slogan "Good Coffee, Better Mood" bernuansa cokelat khas kedai kopi. (Lampirkan gambar logo pada bagian ini)
+	• Logo & Elemen Visual: Logo berwarna krem dengan tulisan "TEMARA", Better Mood" bernuansa cokelat khas kedai kopi
 	• Fungsi Perlindungan: Mencegah pihak atau pengembang lain membuat dan mengedarkan aplikasi kasir serupa dengan menggunakan nama atau identitas logo yang dapat membingungkan pengguna maupun konsumen.
 
 C. Pemilihan Lisensi Distribusi
